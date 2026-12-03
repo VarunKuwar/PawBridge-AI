@@ -1,0 +1,12 @@
+.git
+.vscode
+.env
+*.db
+*.db-wal
+*.db-shm
+__pycache__
+.pytest_cache
+frontend/node_modules
+frontend/dist
+tests
+EVAL_REPORT.md

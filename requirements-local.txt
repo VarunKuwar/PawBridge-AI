@@ -1,0 +1,10 @@
+-r requirements.txt
+uvicorn>=0.30.0
+pytest>=8.0.0
+websockets>=13.0
+rank-bm25>=0.2.2
+numpy>=2.0.0
+deepgram-sdk>=3.7.0
+cartesia>=1.0.0
+livekit>=0.18.0
+livekit-api>=0.8.0

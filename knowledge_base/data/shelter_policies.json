@@ -1,0 +1,133 @@
+[
+  {
+    "id": "policy-hours-locations",
+    "title": "Shelter Locations & Visiting Hours",
+    "category": "hours",
+    "keywords": [
+      "hours",
+      "visiting",
+      "timing",
+      "open",
+      "closed",
+      "shelter",
+      "location",
+      "address",
+      "mumbai",
+      "bandra",
+      "thane",
+      "worli",
+      "samay",
+      "baje"
+    ],
+    "content": "PawBridge operates three shelters: (1) Mumbai Central Shelter at Worli is open Tuesday to Sunday, 10:00 AM to 6:00 PM (closed Mondays); (2) Bandra Paws Sanctuary is open daily, 10:30 AM to 6:30 PM; (3) Thane Rescue Home is open Wednesday to Monday, 9:30 AM to 5:30 PM (closed Tuesdays). Meet-and-greet slots run in 30-minute windows between 11:00 AM and 5:30 PM."
+  },
+  {
+    "id": "policy-adoption-fees",
+    "title": "Adoption Fees & Included Care",
+    "category": "fees",
+    "keywords": [
+      "fee",
+      "fees",
+      "cost",
+      "price",
+      "charges",
+      "adoption fee",
+      "kitna",
+      "kharcha",
+      "payment",
+      "refund"
+    ],
+    "content": "Standard adoption fees are INR 1,500 for dogs and puppies, and INR 1,000 for cats and kittens. Senior pets (4+ years) have a waived or subsidized INR 500 fee. The fee includes age-appropriate core vaccinations, deworming, spay/neuter surgery (or shelter-covered surgery voucher), microchip registration, and a 7-day starter food pack."
+  },
+  {
+    "id": "policy-vaccination-spay",
+    "title": "Vaccination, Microchipping & Spay/Neuter Rules",
+    "category": "medical",
+    "keywords": [
+      "vaccine",
+      "vaccination",
+      "vaccinated",
+      "rabies",
+      "dhppi",
+      "fvrcp",
+      "spay",
+      "neuter",
+      "sterilization",
+      "microchip",
+      "medical",
+      "deworming"
+    ],
+    "content": "All adult pets receive core vaccinations (DHPPi + Rabies for dogs; FVRCP + Rabies for cats), microchipping, and spay/neuter prior to adoption. Puppies or kittens under 6 months with an upcoming booster or sterilization date are adopted under a shelter-covered medical voucher redeemable free of charge at any PawBridge partner clinic."
+  },
+  {
+    "id": "policy-home-check",
+    "title": "Adopter Eligibility & Home-Check Requirements",
+    "category": "eligibility",
+    "keywords": [
+      "eligibility",
+      "home check",
+      "apartment",
+      "balcony",
+      "netting",
+      "id",
+      "documents",
+      "requirements",
+      "age",
+      "rent",
+      "landlord"
+    ],
+    "content": "Adopters must be 21 years or older with valid government photo ID (Aadhaar, PAN, or Passport) and proof of pet-friendly residence. For apartments above the ground floor adopting cats or small dogs, balcony/window netting is mandatory before final handover. A quick 15-minute video or in-person home check is completed within 48 hours of application approval."
+  },
+  {
+    "id": "policy-foster-return",
+    "title": "Foster-to-Adopt & 14-Day Adjustment Return Policy",
+    "category": "foster",
+    "keywords": [
+      "foster",
+      "trial",
+      "return",
+      "adjustment",
+      "cooling off",
+      "bring back",
+      "14 days",
+      "orientation"
+    ],
+    "content": "PawBridge supports a 14-day guided adjustment period. If an adoption does not work out due to allergies or pet incompatibility, PawBridge welcomes the pet back with full behavioral transition support and transfers the adoption credit toward another compatible match. Short-term fostering (2 to 6 weeks) includes shelter-supplied food and basic clinic care."
+  },
+  {
+    "id": "policy-booking-cancellation",
+    "title": "Visit Booking, Rescheduling & Cancellation Rules",
+    "category": "appointments",
+    "keywords": [
+      "visit",
+      "slot",
+      "book",
+      "booking",
+      "reschedule",
+      "cancel",
+      "appointment",
+      "meet and greet",
+      "pin",
+      "verify"
+    ],
+    "content": "Adopters must verify identity with their registered phone number and 4-digit PIN before booking, rescheduling, or cancelling a meet-and-greet visit. Each slot accommodates one adopter family per pet to prevent stress. Cancellations or reschedules are free up to 2 hours before the slot start time."
+  },
+  {
+    "id": "policy-emergency-contacts",
+    "title": "Emergency Vet & After-Hours Helpline",
+    "category": "emergency",
+    "keywords": [
+      "emergency",
+      "urgent",
+      "vet",
+      "sick",
+      "injured",
+      "lost",
+      "helpline",
+      "contact",
+      "coordinator",
+      "human"
+    ],
+    "content": "For post-adoption medical emergencies or lost-pet alerts, call the 24/7 PawBridge Emergency Vet Desk at +91-22-4001-9999. For non-urgent adoption inquiries, ask the voice concierge to connect you to a human adoption coordinator during shelter hours (10:00 AM - 6:30 PM)."
+  }
+]

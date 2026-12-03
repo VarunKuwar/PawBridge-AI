@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #FAF8F5;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F2EFE9;
+  --border-stone: #E6E0D6;
+  --border-stone-hover: #CFC6B8;
+  --ink-primary: #1E1B18;
+  --ink-secondary: #686158;
+  --accent-terracotta: #C45732;
+  --accent-terracotta-hover: #A84625;
+  --accent-sage: #3F6A52;
+  --accent-sage-tint: #EAF2ED;
+  --accent-ochre: #B47420;
+  --accent-ochre-tint: #FAF2E6;
+  --accent-brick: #B53D3D;
+  --accent-brick-tint: #FBECEC;
+}
+
+@layer base {
+  body {
+    font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+  }
+}
+
+.font-display {
+  font-family: "Fraunces", Georgia, serif;
+  letter-spacing: -0.02em;
+}
+
+.font-mono-tabular {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes calm-wave {
+  0%, 100% {
+    transform: scaleY(0.3);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.voice-wave-bar {
+  animation: calm-wave 900ms ease-in-out infinite;
+}
